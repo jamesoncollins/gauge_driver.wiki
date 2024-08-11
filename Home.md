@@ -1,6 +1,6 @@
 
 # Major TODOs
- - [] asdf
+-[] asdf
 
 # Project Status
 
