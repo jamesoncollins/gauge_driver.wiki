@@ -1,9 +1,10 @@
 
 # Major Project Milestones
 - [x] Rev1 hardware spin
-- [ ] Speed / tach analog gauges
-- [ ] OLED and LCD screen support
-- [ ] ECU interface
+- [x] Speed / tach analog gauges
+- [x] OLED and LCD screen support
+- [x] ECU interface
+- [ ] Shift indicator: audible
 - [ ] Rev2 hardware spin
 
 
