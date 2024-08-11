@@ -1,6 +1,11 @@
 
-# Major TODOs
--[] asdf
+# Major Project Milestones
+- [x] Rev1 hardware spin
+- [ ] Speed / tach analog gauges
+- [ ] OLED and LCD screen support
+- [ ] ECU interface
+- [ ] Rev2 hardware spin
+
 
 # Project Status
 
