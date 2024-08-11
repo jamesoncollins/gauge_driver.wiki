@@ -1,3 +1,7 @@
+
+
+# Project Status
+
 | Rev1 HW Feature | HW Status | SW Status | Rev2 Plans | Notes |
 | --- | --- | --- | --- | --- |
 | Analog input (4 channels) | Good enough | Not implemented. | Better buffering and filtering. | These ADCs are part of the microcontroller. Because of the type of converter these are I have to pick a specific bandwidth. I don't know what that should be, but I think no more than 100Hz. |
@@ -6,8 +10,7 @@
 | Stepper Motors | Minor layout issues, but works for tach, speed and odometer. | Low speeds and RPMs have very visible movement which looks like a problem with integer math.  Occasionally missing steps. | Fix minor layout issues, but mostly nothing. | Using a very standard gauge stepper, the x27. I use the same stepper driver to also drive the odometer, this seems to work fine.  Debating putting an x27 on both boards rather than sending 8 wires across the board-to-board cable just for motors. |
 | Idiot Lights | Fine? | Fine? | No change? | Break and beam work, but alternator doesn't.  I haven't tried any other idiot lights. |
 | Accelerometer | Good | Good | No plans |  |
-| ECU Interface | Good | Good | No Plans | Works with either ODB2 or MUT3, both using K-line. I have a chromed 93 ecu, that's the only thing tested. MUT3 is faster, 400sps when the engine isn't running and ~200sps with the engine running. It's not clear why there is a difference but I assume that the ECU control loop must use more processing time when running, and I also assume that I am supposed to limit the request rate anyway as according to some spec. 
- This is true for ODB2 so I assume its true for MUT3, but I don't have the spec. |
+| ECU Interface | Good | Good | No Plans | Works with either ODB2 or MUT3, both using K-line. I have a chromed 93 ecu, that's the only thing tested. MUT3 is faster, 400sps when the engine isn't running and ~200sps with the engine running. It's not clear why there is a difference but I assume that the ECU control loop must use more processing time when running, and I also assume that I am supposed to limit the request rate anyway as according to some spec. This is true for ODB2 so I assume its true for MUT3, but I don't have the spec. |
 | Bluetooth | Dunno | Nothing | No Plans | I haven't tested this. The Bluetooth module is part of the microcontroller, so I'm positive that works. Buuut, the antenna it integrated into the board. I have no idea if that will work. What's the point? I don't know. I'm thinking you might use it to download ECU data logs that are stored on an SD card on the board, that way you don't have to disassemble. |
 | USB | Good | Good | No Plans | USB support is part of the microcontroller. Currently it can be used as a virtual serial port, so it could be used for wired communication to a PC. |
 | Screen | Minor layout issues. | Mostly fine. Haven't tested PWM for LCD dimming. | Fix incorrect pinout for LCD.  Fix regulator layout for OLED boost-buck and enable signals. | Since the LCD pinout is wrong I wasn't able to test it, or PWM dimming. The OLED works well but required hand-reworking to add some enable signals. I don't yet know if I can make the OLED brighter. I think I can. OLED requires some code to jitter pixles to prevent burn-in. |
