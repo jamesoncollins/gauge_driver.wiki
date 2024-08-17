@@ -5,6 +5,7 @@
 - [x] OLED and LCD screen support
 - [x] ECU interface
 - [ ] Shift indicator: audible
+- [ ] Shift indicator: screen
 - [ ] Rev2 hardware spin
 
 YouTube Video:
