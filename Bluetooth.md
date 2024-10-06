@@ -21,3 +21,10 @@ The primary user application (gauge_driver.bin/hex/elf) is loaded at 0x0800_7000
 ![image](https://github.com/user-attachments/assets/97397c0b-b9fa-4aee-9218-fb7d08df8d84)
 
 
+# Live Monitoring
+
+As of... right now... the board will export some data over bluetooth (like ECU data).  I have made a proof-of-concept android app to display some of this data available [here](https://github.com/jamesoncollins/ble-starter-android)
+
+![image](https://github.com/user-attachments/assets/ab3510f2-4148-4313-8b78-685919e22bdc)
+
+A proof-of-concept android 
