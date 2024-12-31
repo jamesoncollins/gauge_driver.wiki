@@ -5,7 +5,7 @@ Running bluetooth on the STM32WB requires that you load a pre-compiled binary on
  1) get firmware update start address
  
  fus address:  0x080EC000
- ble stack address: 0x080CE000
+ ble stack address: 0x080CE000 (hm, the tool autoset 0x080D0000)
   
  2) flash updated FUS https://github.com/STMicroelectronics/STM32CubeWB/blob/master/Projects/STM32WB_Copro_Wireless_Binaries/STM32WB5x/stm32wb5x_FUS_fw.bin
  
