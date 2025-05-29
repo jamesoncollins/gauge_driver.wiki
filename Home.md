@@ -8,7 +8,7 @@
 - [x] Shift indicator: screen
 - [x] Rev2 hardware spin
 
-YouTube Video:
+YouTube Video (Click to Play):
 
 [![Img alt text](https://img.youtube.com/vi/6oMHE-MhBiQ/0.jpg)](https://www.youtube.com/watch?v=6oMHE-MhBiQ)
 
