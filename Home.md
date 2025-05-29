@@ -14,6 +14,8 @@ YouTube Video (Click to Play):
 
 # Project Status
 
+[Online Table Editor Tool](https://table-magic.guntrip.co.uk/#)
+
 | Rev1 HW Feature | HW Status | SW Status | Rev2 Plans | Notes |
 | --- | --- | --- | --- | --- |
 | Analog input (4 channels) | Good enough | Not implemented. | Better buffering and filtering. | These ADCs are part of the microcontroller. Because of the type of converter these are I have to pick a specific bandwidth. I don't know what that should be, but I think no more than 100Hz. |
