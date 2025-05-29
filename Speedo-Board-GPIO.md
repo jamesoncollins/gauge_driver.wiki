@@ -2,6 +2,8 @@ The speedo board has an additional i2c IO expander. Like the display board it is
 
 These devices are NOT protected from over-current conditions.  Be sure to protect the circuits with appropriate fuses.
 
+Like the screen board's IO expander this one also has 4 channels of comparator inputs allowing you to test inputs against a 3.4V reference.
+
 ![image](https://github.com/user-attachments/assets/5e71d09c-f468-4545-a1d2-bd206a5aff12)
 
 ![image](https://github.com/user-attachments/assets/bb2664fb-26a5-4107-a6fe-b4b277641b18)
