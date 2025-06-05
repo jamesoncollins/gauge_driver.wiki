@@ -12,11 +12,18 @@ The main board comes with a pigtail 8-pin JST connector which must be soldered t
 # Screen Board Mounting Modifications
 
 
-## Option1: Manually remove 0.06" of material from the highlited areas below, and then use putty epoxy to build apporpaite mounting ledges.
+## Option1: Manually 
+
+This is a bit more of an art than a science, but center the PCB in the middle of the bulb cluster, approximately 0.057" from the top.  Mark the outline of the board and remove 0.06" of material from that area. Use putty epoxy to build appropriate mounting ledges.
+
 ![image](https://github.com/user-attachments/assets/02772c41-49dc-429a-a77a-0ba35dece686)
 
+![image](https://github.com/user-attachments/assets/81522f24-5014-4b9f-958a-cb05347d3ed0)
 
-## Option2: Machine away 0.6" of material from the entire center cluster area and use the 3d-printed mounting bracket.
+
+## Option2: Machining + 3d-print 
+
+Machine away 0.6" of material from the entire center cluster area and use the 3d-printed mounting bracket.
 ![image](https://github.com/user-attachments/assets/ef7da833-58c0-404c-807b-124d25665dd9)
 
 
