@@ -5,7 +5,20 @@ The main board comes with a pigtail 8-pin JST connector which must be soldered t
 
 ![image](https://github.com/user-attachments/assets/5e3620fc-5b74-4566-a410-059237c280eb)
 ![image](https://github.com/user-attachments/assets/b20ec73d-912c-45e0-aef4-d7a610b916f6)
-![image](https://github.com/user-attachments/assets/4e68bd6a-35f8-4f0b-9a30-cdbae563561f)
+![image](https://github.com/user-attachments/assets/3329bac8-653e-4834-bc7d-b6ceb3ee5279)
+
+
+
+# Screen Board Mounting Modifications
+
+
+## Option1: Manually remove 0.06" of material from the highlited areas below, and then use putty epoxy to build apporpaite mounting ledges.
+![image](https://github.com/user-attachments/assets/02772c41-49dc-429a-a77a-0ba35dece686)
+
+
+## Option2: Machine away 0.6" of material from the entire center cluster area and use the 3d-printed mounting bracket.
+![image](https://github.com/user-attachments/assets/ef7da833-58c0-404c-807b-124d25665dd9)
+
 
 
 # Warning Lamp Wiring and Screen Boards GPIO Expander
