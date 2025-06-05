@@ -16,9 +16,7 @@ The main board comes with a pigtail 8-pin JST connector which must be soldered t
 
 This is a bit more of an art than a science, but center the PCB in the middle of the bulb cluster, approximately 0.057" from the top.  Mark the outline of the board and remove 0.06" of material from that area. Use putty epoxy to build appropriate mounting ledges.
 
-![image](https://github.com/user-attachments/assets/02772c41-49dc-429a-a77a-0ba35dece686)
-
-![image](https://github.com/user-attachments/assets/81522f24-5014-4b9f-958a-cb05347d3ed0)
+![image](https://github.com/user-attachments/assets/ecf60286-09bf-488a-8e27-9450ce6a74d8)
 
 
 ## Option2: Machining + 3d-print 
