@@ -42,3 +42,5 @@ YouTube Video (Click to Play):
 - [ ] Install a row of headers above and below the SSR pins to allow the relays to be attached to a voltage rail
 - [ ] Install 250-400mA PTC fuse to supply SSR power
 - [ ] Insufficient clearance for SSR header, it hits the speedo assembly.  It either needs to be curved 90d or moved entirely.
+
+Note, also check CHANGELOG  in repo for additional TODO entries.
