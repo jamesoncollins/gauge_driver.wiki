@@ -42,5 +42,6 @@ YouTube Video (Click to Play):
 - [ ] Install a row of headers above and below the SSR pins to allow the relays to be attached to a voltage rail
 - [ ] Install 250-400mA PTC fuse to supply SSR power
 - [ ] Insufficient clearance for SSR header, it hits the speedo assembly.  It either needs to be curved 90d or moved entirely.
+- [ ] Support the remainder of the warning bulbs ( Anti-Lock, Tour, Cruise, and ACS ).  Need to determine the type of inputs these are.  If they are simple switches (like Brake) then we can just populate 4 more channels for clamping diodes.
 
 Note, also check CHANGELOG  in repo for additional TODO entries.
