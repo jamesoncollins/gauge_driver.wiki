@@ -8,9 +8,16 @@
 - [x] Shift indicator: screen
 - [x] Rev2 hardware spin
 
-YouTube Video (Click to Play):
+# YouTube Videos
+For all these videos you can click the thumbnail to play them.
 
+Or, go to this youtube playlist: https://www.youtube.com/watch?v=pKJYCpIHn_Y&list=PLWoO4CHHxNom9YJ08-GI90wq1m9tMRBKT
+
+Basic Gauge Movement
 [![Img alt text](https://img.youtube.com/vi/6oMHE-MhBiQ/0.jpg)](https://www.youtube.com/watch?v=6oMHE-MhBiQ)
+
+Shift Indicator
+[![Img alt text](https://img.youtube.com/vi/pKJYCpIHn_Y/0.jpg)](https://www.youtube.com/watch?v=pKJYCpIHn_Y)
 
 # Project Status
 
