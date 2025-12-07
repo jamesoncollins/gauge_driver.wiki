@@ -23,6 +23,16 @@ This video shows the OLED screen, shift indicator, gauge movement, and ECU integ
 
 [![Img alt text](https://img.youtube.com/vi/pKJYCpIHn_Y/0.jpg)](https://www.youtube.com/watch?v=pKJYCpIHn_Y)
 
+
+# Features
+
+## Bluetooth Interface
+
+### Wireless Firmware Updates
+
+<img width="3793" height="1421" alt="image" src="https://github.com/user-attachments/assets/348e4e13-6b54-40be-81cf-90df3f09b71a" />
+
+
 # Project Status
 
 [Online Table Editor Tool](https://table-magic.guntrip.co.uk/#)
