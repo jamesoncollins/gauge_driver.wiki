@@ -28,9 +28,13 @@ This video shows the OLED screen, shift indicator, gauge movement, and ECU integ
 
 ## Bluetooth Interface
 
+Right now you can use a web page to access the bluetooth interface of the board.  It doesnt do much yet, but it can do firmware.
+
+https://jamesoncollins.github.io/gauge_driver/web/webui.html
+
 ### Wireless Firmware Updates
 
-<img width="3793" height="1421" alt="image" src="https://github.com/user-attachments/assets/348e4e13-6b54-40be-81cf-90df3f09b71a" />
+<img width="1000"alt="image" src="https://github.com/user-attachments/assets/8e128b6a-4ec2-453f-8a47-b11a5fabd94f" />
 
 
 # Project Status
