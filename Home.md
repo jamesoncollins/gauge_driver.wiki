@@ -9,8 +9,7 @@
 - [x] Rev2 hardware spin
 
 # Minor Outstanding Issues (also see issue tracker)
-- [ ] Need to address OLED sunlight readability (more brightness, maybe a polarizer)
-- [ ] Haven't written software for the LCD screen yet.  It might be brighter but it will be ugly at night.
+- [ ] Need to address sunlight readability (more brightness, maybe adding anti-glare coatings or a polarizer)
 - [ ] I have only tested/implemented the Brake, High-Beam, 4WS-Oil, and Battery lights. I have the ability to do the others, but haven't tried.
 
 
