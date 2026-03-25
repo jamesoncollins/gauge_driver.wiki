@@ -10,7 +10,7 @@ The project gives:
  - Bluetooth for wireless firmware updates and remote data logging
 
 
-<src="https://github.com/user-attachments/assets/4a316ec3-fbc0-40c1-8c91-25d612661735" />
+![222222](https://github.com/user-attachments/assets/4a316ec3-fbc0-40c1-8c91-25d612661735")
 
 ![20240618_200705](https://github.com/user-attachments/assets/a5be3cda-274e-4007-bc8a-5435bbe91d74)
 
