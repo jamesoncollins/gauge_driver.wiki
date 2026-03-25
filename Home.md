@@ -1,3 +1,23 @@
+# Background
+
+This is a hardware and software project to retromod the gauge cluster of a 3000gt to use servo motors, and integrate a small screen.  Hopefully this can be ported to other cars in the future.
+
+The project gives:
+ - Servo motor tach and speedo needles
+ - 2.4" OLED or LCD
+ - ECU integration (MUT3 only)
+ - Ability to display & plot ECU values like WB02
+ - Bluetooth for wireless firmware updates and remote data logging
+
+
+<img width="1758" height="989" alt="image" src="https://github.com/user-attachments/assets/4a316ec3-fbc0-40c1-8c91-25d612661735" />
+
+![20240618_200705](https://github.com/user-attachments/assets/a5be3cda-274e-4007-bc8a-5435bbe91d74)
+
+![20240618_203409](https://github.com/user-attachments/assets/87da75fb-8708-47eb-8966-ca32a60d3f65)
+
+https://github.com/user-attachments/assets/384f5737-14e2-42bc-a71d-69c478a6d7d6
+
 
 # Major Project Milestones
 - [x] Rev1 hardware spin
